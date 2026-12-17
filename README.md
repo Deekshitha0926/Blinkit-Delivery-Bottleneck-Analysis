@@ -409,6 +409,8 @@ The most severe delivery problem occurs in Andheri-Bandra West during evenings, 
 
 **D1 conclusion:** Operational stage delays are supported by the data, Fresh Produce is a localized rather than network-wide issue, and the wider decline in delivery compliance cannot be explained by the three bottlenecks alone.
 
+## D2 — Dashboard Specification
+
 ### Sheet 1 – Weekly Delivery Compliance by City
 
 - **Chart type:** Line chart
