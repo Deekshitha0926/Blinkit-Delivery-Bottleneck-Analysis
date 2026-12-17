@@ -1,0 +1,33 @@
+cluster_name,city,day_part,total_orders,compliance_pct,mean_delivery_minutes,late_orders
+Andheri-Bandra West,Mumbai,Morning,166,78.9,9.0,35
+Andheri-Bandra West,Mumbai,Afternoon,205,82.0,9.12,37
+Andheri-Bandra West,Mumbai,Evening,294,9.2,13.04,267
+Andheri-Bandra West,Mumbai,Late night,87,79.3,9.14,18
+South Mumbai,Mumbai,Morning,125,88.8,8.46,14
+South Mumbai,Mumbai,Afternoon,174,94.8,8.1,9
+South Mumbai,Mumbai,Evening,260,91.9,8.26,21
+South Mumbai,Mumbai,Late night,56,91.1,8.45,5
+Navi Mumbai,Mumbai,Morning,122,84.4,9.07,19
+Navi Mumbai,Mumbai,Afternoon,158,80.4,9.17,31
+Navi Mumbai,Mumbai,Evening,238,82.8,8.96,41
+Navi Mumbai,Mumbai,Late night,71,85.9,8.72,10
+Thane-Mulund,Mumbai,Morning,110,80.0,9.11,22
+Thane-Mulund,Mumbai,Afternoon,111,82.9,8.98,19
+Thane-Mulund,Mumbai,Evening,177,85.3,8.9,26
+Thane-Mulund,Mumbai,Late night,49,10.2,12.08,44
+Koramangala-HSR,Bengaluru,Morning,172,88.4,8.79,20
+Koramangala-HSR,Bengaluru,Afternoon,214,59.8,9.99,86
+Koramangala-HSR,Bengaluru,Evening,293,83.6,8.78,48
+Koramangala-HSR,Bengaluru,Late night,94,85.1,8.94,14
+Whitefield-Marathahalli,Bengaluru,Morning,151,23.8,11.9,115
+Whitefield-Marathahalli,Bengaluru,Afternoon,174,79.3,9.22,36
+Whitefield-Marathahalli,Bengaluru,Evening,247,81.0,9.26,47
+Whitefield-Marathahalli,Bengaluru,Late night,74,81.1,9.09,14
+Indiranagar-CBD,Bengaluru,Morning,156,92.3,8.29,12
+Indiranagar-CBD,Bengaluru,Afternoon,177,91.0,8.55,16
+Indiranagar-CBD,Bengaluru,Evening,271,89.7,8.45,28
+Indiranagar-CBD,Bengaluru,Late night,82,84.1,8.61,13
+Electronic City-Bannerghatta,Bengaluru,Morning,79,82.3,9.22,14
+Electronic City-Bannerghatta,Bengaluru,Afternoon,125,76.0,9.34,30
+Electronic City-Bannerghatta,Bengaluru,Evening,181,81.8,9.1,33
+Electronic City-Bannerghatta,Bengaluru,Late night,54,79.6,9.24,11

@@ -1,0 +1,17 @@
+city,order_week,total_orders,compliant_orders,compliance_pct
+Bengaluru,1,273,232,85.0
+Bengaluru,2,289,245,84.8
+Bengaluru,3,296,246,83.1
+Bengaluru,4,302,237,78.5
+Bengaluru,5,339,272,80.2
+Bengaluru,6,347,268,77.2
+Bengaluru,7,343,249,72.6
+Bengaluru,8,355,258,72.7
+Mumbai,1,287,240,83.6
+Mumbai,2,287,224,78.0
+Mumbai,3,297,225,75.8
+Mumbai,4,308,233,75.6
+Mumbai,5,288,215,74.7
+Mumbai,6,297,222,74.7
+Mumbai,7,317,199,62.8
+Mumbai,8,322,227,70.5
